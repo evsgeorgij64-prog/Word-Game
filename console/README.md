@@ -1,6 +1,6 @@
-# Wordle (Russian)
+# Word_Game (Russian)
 
-Console Wordle clone for Windows (`.exe`), inspired by **Wordle**. No Python needed. Russian only.
+Console Word_Game clone for Windows (`.exe`), inspired by **Wordle**. No Python needed. Russian only.
 
 ## Features
 
